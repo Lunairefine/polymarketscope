@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Project specific
+polymarket_engine/data/*.csv
+polymarket_engine/data/*.json
+!polymarket_engine/data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
